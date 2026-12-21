@@ -1,0 +1,13 @@
+{
+  "webcredentials": {
+    "apps": ["DJWV696HM8.app.wyvis"]
+  },
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["DJWV696HM8.app.wyvis"],
+        "components": [{ "/": "/oauth/callback" }]
+      }
+    ]
+  }
+}
